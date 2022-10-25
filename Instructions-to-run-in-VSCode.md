@@ -46,3 +46,22 @@ It is expected that some tests will fail, since the functionality they test is n
 
 ---
 
+### Avoid committing changes to Eclipse configuration files
+The following configuration files were originally created to ensure that a student is able to successfully open this project in [Eclipse](../../wiki/Instructions-to-run-in-Eclipse):
+- `.classpath`
+- `.project`
+- `.settings/org.eclipse.buildship.core.prefs`
+
+However, VSCode makes changes to these files. Avoid committing and pushing these changes to your repository, otherwise your team members may have issues running the project after pulling these files on their machines.
+
+![VSCode: Do Not Commit Configuration Files](https://user-images.githubusercontent.com/14240889/197676178-a52f0cc6-f417-4d54-8fe1-9c361a13b18a.png)
+
+#### Can we delete the Eclipse configuration files if none of us are using Eclipse?
+Yes. If nobody in your team is using Eclipse, then feel free to:
+- completely delete these configuration files
+- add these files to `.gitignore` (so they will not be tracked in the future), as shown in the image below
+- commit the deleted files and the changes to `.gitignore`, and
+- push the commit to your repository
+
+As a side note, IntelliJ IDEA does not require these Eclipse files, so these are safe to delete.
+![VSCode: Ignore Eclipse Configuration Files](https://user-images.githubusercontent.com/14240889/197676695-d5ef374e-b5a5-44bb-8fc7-6b09ad23d7bc.png)
