@@ -1,0 +1,1 @@
+See this google [docs](https://docs.google.com/document/d/1S0B8EgHHzcqD2q7t0lboh7Z0f35c4LywplUnFOjiHGs/edit?usp=sharing) for instructions to run this Bioinformatics project in [VSCode](https://code.visualstudio.com/).
