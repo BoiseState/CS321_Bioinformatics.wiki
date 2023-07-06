@@ -4,8 +4,8 @@ $ javac -version
 ```
 
 NOTE:
-- JDK 18, JDK 16, JDK 15, JDK 14, JDK 13, JDK 12, JDK 10 and JDK 9 are deprecated versions, and although they may work with this project, it is not recommended to use them
-- JDK 19, which is the latest version of Java and will be deprecated in March 2023, works with this project
+- JDK 19, JDK 18, JDK 16, JDK 15, JDK 14, JDK 13, JDK 12, JDK 10 and JDK 9 are deprecated versions, and although they may work with this project, it is not recommended to use them
+- JDK 20, which is the latest version of Java (but will be deprecated in September 2023), works with this project
 
 
 For this project, it is recommended to use a [long-term support (LTS)](https://en.wikipedia.org/wiki/Java_version_history) JDK version, either: 
