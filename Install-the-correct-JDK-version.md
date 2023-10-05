@@ -4,22 +4,24 @@ $ javac -version
 ```
 
 NOTE:
-- JDK 19, JDK 18, JDK 16, JDK 15, JDK 14, JDK 13, JDK 12, JDK 10 and JDK 9 are deprecated versions, and although they may work with this project, it is not recommended to use them
-- JDK 20, which is the latest version of Java (but will be deprecated in September 2023), works with this project
+- JDK 20, JDK 19, JDK 18, JDK 16, JDK 15, JDK 14, JDK 13, JDK 12, JDK 10 and JDK 9 are deprecated versions, and although they may work with this project, it is not recommended to use them
+- JDK 22, which will be available in March 2024, will be deprecated in September 2024, and therefore, it's not recommended to use
 
 
 For this project, it is recommended to use a [long-term support (LTS)](https://en.wikipedia.org/wiki/Java_version_history) JDK version, either: 
 - Java JDK 8,
-- Java JDK 11 or 
-- Java JDK 17
+- Java JDK 11,
+- Java JDK 17 or 
+- Java JDK 21
 
 ---
 
 ### Where do I download the JDK?
 Download the free version of 
 - [Azul Zulu OpenJDK 8](https://www.azul.com/downloads/?version=java-8-lts&package=jdk), 
-- [Azul Zulu OpenJDK 11](https://www.azul.com/downloads/?version=java-11-lts&package=jdk) or 
-- [Azul Zulu OpenJDK 17](https://www.azul.com/downloads/?version=java-17-lts&package=jdk) 
+- [Azul Zulu OpenJDK 11](https://www.azul.com/downloads/?version=java-11-lts&package=jdk),
+- [Azul Zulu OpenJDK 17](https://www.azul.com/downloads/?version=java-17-lts&package=jdk) or 
+- [Azul Zulu OpenJDK 21](https://www.azul.com/downloads/?version=java-21-lts&package=jdk)
 
 from the [Azul Zulu Builds of OpenJDK](https://www.azul.com/downloads/?package=jdk#download-openjdk). 
 
@@ -32,6 +34,6 @@ NOTE: [Azul is a company](https://en.wikipedia.org/wiki/Azul_Systems) that distr
 ---
 
 ### What if I want to download the official JDK from Oracle?
-You can download [Oracle JDK 17](https://www.oracle.com/java/technologies/downloads/#java17) without creating a free Oracle account.
+You can download [Oracle JDK 17](https://www.oracle.com/java/technologies/downloads/#java17) or [Oracle JDK 21](https://www.oracle.com/java/technologies/downloads/#java21) without having to create a free Oracle account.
 
 You can also download [Oracle JDK 8](https://www.oracle.com/java/technologies/downloads/#java8) or [Oracle JDK 11](https://www.oracle.com/java/technologies/downloads/#java11), but this requires the creation of a free Oracle account.
