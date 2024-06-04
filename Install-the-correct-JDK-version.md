@@ -3,17 +3,17 @@ Use the following command to check your JDK version installed:
 $ javac -version
 ```
 
-NOTE:
-- JDK 20, JDK 19, JDK 18, JDK 16, JDK 15, JDK 14, JDK 13, JDK 12, JDK 10 and JDK 9 are deprecated versions, and although they may work with this project, it is not recommended to use them
-- JDK 22, which is the latest version of Java (but will be deprecated in September 2024), works with this project
-- JDK 23, which will be available in September 2024, will be deprecated in March 2025, and therefore, it's not recommended to use
-
-
 For this project, it is recommended to use a [long-term support (LTS)](https://en.wikipedia.org/wiki/Java_version_history) JDK version, either: 
 - Java JDK 8,
 - Java JDK 11,
 - Java JDK 17 or 
 - Java JDK 21
+
+
+**NOTES:**
+- JDK 20, JDK 19, JDK 18, JDK 16, JDK 15, JDK 14, JDK 13, JDK 12, JDK 10 and JDK 9 are deprecated versions, and although they may work with this project, it is not recommended to use them
+- JDK 22, which is the latest version of Java (but will be deprecated in September 2024), works with this project
+- JDK 23, which will be available in September 2024, will be deprecated in March 2025, and therefore, it's not recommended to use
 
 ---
 
