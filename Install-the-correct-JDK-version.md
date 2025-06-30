@@ -11,9 +11,9 @@ For this project, it is recommended to use a [long-term support (LTS)](https://e
 
 
 **NOTES:**
-- JDK 22, JDK 20, JDK 19, JDK 18, JDK 16, JDK 15, JDK 14, JDK 13, JDK 12, JDK 10 and JDK 9 are deprecated versions, and although they may work with this project, it is not recommended to use them
-- JDK 23, which is the latest version of Java (but will be deprecated in March 2025), works with this project
-- JDK 24, which will be available in March 2025, will be deprecated in September 2025, and therefore, it's not recommended to use
+- JDK 23, JDK 22, JDK 20, JDK 19, JDK 18, JDK 16, JDK 15, JDK 14, JDK 13, JDK 12, JDK 10 and JDK 9 are deprecated versions, and although they may work with this project, it is not recommended to use them
+- JDK 24, which is the latest version of Java (but will be deprecated in September 2025), works with this project
+- JDK 25, which will be available in March 2026, is not yet supported by Gradle, and therefore, it's not recommended to use
 
 ---
 
@@ -35,6 +35,6 @@ NOTE: [Azul is a company](https://en.wikipedia.org/wiki/Azul_Systems) that distr
 ---
 
 ### What if I want to download the official JDK from Oracle?
-You can download [Oracle JDK 17](https://www.oracle.com/java/technologies/downloads/#java17) or [Oracle JDK 21](https://www.oracle.com/java/technologies/downloads/#java21) without having to create a free Oracle account.
+You can download [Oracle JDK 21](https://www.oracle.com/java/technologies/downloads/#java21) without having to create a free Oracle account.
 
-You can also download [Oracle JDK 8](https://www.oracle.com/java/technologies/downloads/#java8) or [Oracle JDK 11](https://www.oracle.com/java/technologies/downloads/#java11), but this requires the creation of a free Oracle account.
+You can also download [Oracle JDK 8](https://www.oracle.com/java/technologies/downloads/#java8), [Oracle JDK 11](https://www.oracle.com/java/technologies/downloads/#java11) or [Oracle JDK 17](https://www.oracle.com/java/technologies/downloads/#java17), but this requires the creation of a free Oracle account.
